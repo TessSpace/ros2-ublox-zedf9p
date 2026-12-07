@@ -201,8 +201,6 @@ void AdrUdrProduct::callbackEsfMEAS(const ublox_msgs::msg::EsfMEAS &m) {
       imu_pub_->publish(imu_);
     }
   }
-
-  updater_->force_update();
 }
 
 }  // namespace ublox_node

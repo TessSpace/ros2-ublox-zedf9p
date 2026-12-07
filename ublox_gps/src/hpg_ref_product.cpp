@@ -187,8 +187,6 @@ void HpgRefProduct::callbackNavSvIn(const ublox_msgs::msg::NavSVIN& m) {
   if (!m.active && m.valid && mode_ == SURVEY_IN) {
     setTimeMode(gps_);
   }
-
-  updater_->force_update();
 }
 
 bool HpgRefProduct::setTimeMode(std::shared_ptr<ublox_gps::Gps> gps) {
